@@ -44,7 +44,7 @@ else:
 #======================FORNTEND======================
 st.title("AI-Agent-Powered PPT Generator")
 
-user_query = st.text_area(Write your PPT topic or  Prompt: ")
+user_query = st.text_area("Write your PPT topic or  Prompt: ")
 
 #====================ASSESTS=========================
 # Step 2: Tools creation
@@ -73,7 +73,7 @@ def generate_image(img_prompt):
   with open(f"Image.jpeg",'wb') as f:
     f.write(content)
   from PIL import Image
-  return Image.open("Image.jpeg")
+  return url
 
 # WITH TABS
 tab1, tab2, tab3= st.tabs(["GENERATE IMAGE",
