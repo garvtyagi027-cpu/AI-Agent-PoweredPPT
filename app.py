@@ -123,7 +123,7 @@ if all(ALL_API)and user_query:
   #===================with TABS========================
   with tab1:
     st.header("GENERATE IMAGE GIVE PROMPT")
-    if st.button("Click to generate: ",key="generate_img_button"):
+    if st.button("Click to generate: ", key="generate_img_button"):
       with st.spinner("Running Agent.."):
         data = f"https://image.pollinations.ai/{user_query}"
         time.sleep(3)
@@ -133,7 +133,7 @@ if all(ALL_API)and user_query:
   
   with tab2:
     st.header("CHECK LATEST NEWS")
-    if st.button("Fetch news: ",key="news_button"):
+    if st.button("Fetch news: ", key="news_button"):
       with st.spinner("Running Agent.."):
         prompt = """Give latest news India or word news related
         to tech, business, jobs, or user requested Output
@@ -148,7 +148,7 @@ if all(ALL_API)and user_query:
   
   with tab3:
     st.header("Create PPT")
-    if st.spinner("Click to generate: ",key="generate_ppt_button"):
+    if st.spinner("Click to generate: ", key="generate_ppt_button"):
       with st.spinner("Running Agent.."):
         final_prompt = prompt_generator(model,user_query)
   
