@@ -31,7 +31,7 @@ if not all(ALL_API):
 elif all(ALL_API):
    # STEP 1: Model Call
   model = ChatGoogleGenerativeAI(
-  model = "gemini-3.5-flash-lite"
+  model = "gemini-3.5-flash-lite",
   google_api_key = GOOGLE_API_KEY
   )
 st.sidebar.success("API KEYS LOADED SUCCESSFULLY")
